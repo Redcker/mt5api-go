@@ -22,10 +22,10 @@
 使用 Go 1.22 或更高版本，在自己的 Go 项目中安装依赖。
 
 ```sh
-go get github.com/Redcker/mt5api-go@main
+go get github.com/Redcker/mt5api-go@latest
 ```
 
-旧版项目可以继续使用锁定的 v0.1.0。迁移时请同时更新 go.mod 和所有 import 路径。新路径请用 @main 安装，Go 会在 go.mod 中记录具体版本。
+从 v0.2.0 起，请使用 Redcker 模块路径。旧路径仍可固定使用 `v0.1.0`，请勿在旧路径上使用 `@latest`。详见[迁移说明](CHANGELOG.md)。
 
 包名为 `mt5`。要运行[只读示例](examples/account/main.go)，请克隆本仓库，通过本地环境变量提供可信的 WebTerminal HTTPS 页面地址 `MT5_URL`、数字账号 `MT5_LOGIN` 和密码 `MT5_PASSWORD`，在仓库根目录执行以下命令。
 

@@ -22,10 +22,10 @@ Both SDKs run without a desktop terminal. You can use either independently. For 
 Use Go 1.22 or newer. In your application module, run
 
 ```sh
-go get github.com/Redcker/mt5api-go@main
+go get github.com/Redcker/mt5api-go@latest
 ```
 
-Existing projects can keep v0.1.0 pinned. To migrate, update go.mod and all imports together. Use @main for the new module path. Go records the resolved version in go.mod.
+Starting with v0.2.0, use the Redcker module path. Projects using the previous path can stay pinned to `v0.1.0`. Do not use `@latest` with the old path. See the [migration guide](CHANGELOG.md).
 
 The package name is `mt5`. To try the [read-only example](examples/account/main.go), clone this repository and provide the trusted HTTPS WebTerminal page URL in `MT5_URL`, the numeric account ID in `MT5_LOGIN` and the password in `MT5_PASSWORD` through your local environment. From the repository root, run
 
