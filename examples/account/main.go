@@ -9,7 +9,7 @@ import (
 	"strconv"
 	"time"
 
-	"github.com/Caedrin/mt5api-go"
+	"github.com/Redcker/mt5api-go"
 )
 
 func main() {

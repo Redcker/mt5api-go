@@ -1,4 +1,4 @@
-module github.com/Caedrin/mt5api-go
+module github.com/Redcker/mt5api-go
 
 go 1.22
 

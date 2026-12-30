@@ -6,24 +6,26 @@ An unofficial Go client for MetaTrader 5 WebTerminal. It connects over WebSocket
 
 ## Which SDK should I use?
 
-Use **mt5api-go** for a Go application that connects to MT5 through WebTerminal. If you need **lower latency and more stable connections**, we recommend [**MT SDK**](https://github.com/Caedrin/mt5-sdk). It connects directly to MT4 and MT5 servers using their native protocols over TCP. Compare latency and disconnect rates from your deployment environment using the same broker endpoint.
+Use **mt5api-go** for a Go application that connects to MT5 through WebTerminal. If you need **lower latency and more stable connections**, we recommend [**MT SDK**](https://github.com/Redcker/mt5-sdk). It connects directly to MT4 and MT5 servers using their native protocols over TCP. Compare latency and disconnect rates from your deployment environment using the same broker endpoint.
 
-| | mt5api-go (this project) | [MT SDK](https://github.com/Caedrin/mt5-sdk) |
+| | mt5api-go (this project) | [MT SDK](https://github.com/Redcker/mt5-sdk) |
 | --- | --- | --- |
 | Connection | MT5 WebTerminal over WebSocket | Native MT4 and MT5 protocols over TCP |
 | Integration | Pure Go module | Linux or Windows shared library with a C ABI |
 | Languages | Go | Go, Python, C#, Rust, C++, Node.js, Java |
 | Trading | Market orders and position closing under Apache-2.0 | Read-only trial. Trading requires a commercial license. |
 
-Both SDKs run without a desktop terminal. You can use either independently. For native SDK downloads and setup, see the [quick start](https://github.com/Caedrin/mt5-sdk#quick-start-3-minutes) and [API keys](https://mtsdk.dev).
+Both SDKs run without a desktop terminal. You can use either independently. For native SDK downloads and setup, see the [quick start](https://github.com/Redcker/mt5-sdk#quick-start-3-minutes) and [API keys](https://mtsdk.dev).
 
 ## Start with a demo account
 
 Use Go 1.22 or newer. In your application module, run
 
 ```sh
-go get github.com/Caedrin/mt5api-go@latest
+go get github.com/Redcker/mt5api-go@main
 ```
+
+Existing projects can keep v0.1.0 pinned. To migrate, update go.mod and all imports together. Use @main for the new module path. Go records the resolved version in go.mod.
 
 The package name is `mt5`. To try the [read-only example](examples/account/main.go), clone this repository and provide the trusted HTTPS WebTerminal page URL in `MT5_URL`, the numeric account ID in `MT5_LOGIN` and the password in `MT5_PASSWORD` through your local environment. From the repository root, run
 
